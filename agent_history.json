@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "grantee": "2ASXC",
+  "last_check_utc": "2026-11-07T20:38:30.454783+00:00",
+  "records": {
+    "2ASXC-TMO-SUT-02": {
+      "fcc_id": "2ASXC-TMO-SUT-02",
+      "application_date": "2024-09-24",
+      "description": "SyncUP TRACKER",
+      "source_url": "https://fccid.io/2ASXC"
+    },
+    "2ASXC-TMO-SKW-02": {
+      "fcc_id": "2ASXC-TMO-SKW-02",
+      "application_date": "2024-05-03",
+      "description": "SyncUP Kids Watch V2",
+      "source_url": "https://fccid.io/2ASXC"
+    },
+    "2ASXC-TMO-SKW-05": {
+      "fcc_id": "2ASXC-TMO-SKW-05",
+      "application_date": "2022-08-18",
+      "description": "SyncUP Kids Watch",
+      "source_url": "https://fccid.io/2ASXC"
+    },
+    "2ASXC-TMO-SKW-01": {
+      "fcc_id": "2ASXC-TMO-SKW-01",
+      "application_date": "2021-06-10",
+      "description": "Wearable device",
+      "source_url": "https://fccid.io/2ASXC"
+    },
+    "2ASXC-TMO-NBT-01": {
+      "fcc_id": "2ASXC-TMO-NBT-01",
+      "application_date": "2019-09-10",
+      "description": "SYNCUP PETS",
+      "source_url": "https://fccid.io/2ASXC"
+    }
+  }
+}
